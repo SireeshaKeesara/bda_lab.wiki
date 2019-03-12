@@ -14,3 +14,5 @@ Captions generated for for 8091 images.
 Generated 4 captions for each image by giving the beam_size = 4 in caption_generator file.
 
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab2/screenshots/Screenshot%20(62).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab2/screenshots/img221.JPG)
