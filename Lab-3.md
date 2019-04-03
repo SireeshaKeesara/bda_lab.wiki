@@ -7,9 +7,12 @@
  ### **Sirisha Rella**
  ### **Class Id: 23**
 ### Objective:
-  1.Creating a show and tell model using Flickr_8k dataset which will be used in our project for sports dataset. Generating 
-    captions using that model and reporting accuracy using BLEU image caption evaluation metric measure.
+  1.Creating a show and tell model using Flickr_8k dataset which will be used in our project for sports dataset. 
+    Generating captions using that model and reporting accuracy using BLEU image caption evaluation metric measure.
   2.Perform analytics on your own dataset using Kmeans Clustering a MachineLearningand Deep Learning based Unsupervised 
     Learning.
+### Approach:
+  Step 1: Extracted the features from
+
 
  
