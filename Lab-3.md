@@ -14,6 +14,7 @@
 ### Approach:
   Step 1: Extracted the features from Flickr_8k dataset using VGG model. we use Keras which provides this pre-trained 
   model directly.
+  ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(103).png)
 
 
  
