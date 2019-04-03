@@ -24,7 +24,7 @@ Defined a deep learning model and fit it on the training dataset. We defined the
 
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(106).png)
 
-In Generating Captions model we used Tokenizer to enode the generated words. We create the tokenizer and save it inthe pickle file tokenizer.pkl.
+In Generating Captions model we used Tokenizer to enode the generated words. We create the tokenizer and save it in the pickle file tokenizer.pkl.
 
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(107).png)
 
