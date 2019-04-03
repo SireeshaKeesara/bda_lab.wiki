@@ -15,8 +15,23 @@
   Step 1: Extracted the features from Flickr_8k dataset using VGG model. we use Keras which provides this pre-trained 
   model directly and stored it in features.pk1 file.
   ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(103).png)
+
   Preparing the text data for the images by minimizing descriptions for each image and writing it to a descriptions.txt file. 
+
   ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(104).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(106).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(107).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(108).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(109).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(110).png)
+
+![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(111).png)
+
 
 
  
