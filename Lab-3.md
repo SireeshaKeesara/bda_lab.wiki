@@ -20,6 +20,11 @@
 
   ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(104).png)
 
+Defined a deep learning model and fit it on the training dataset. We defined the model based on merge model. It has 3 parts.
+Photo Feature Extractor: This is a 16-layer VGG model pre-trained on the ImageNet dataset. We have pre-processed the photos with the VGG model (without the output layer) and will use the extracted features predicted by this model as input.
+Sequence Processor:This is a word embedding layer for handling the text input, followed by a Long Short-Term Memory (LSTM) recurrent neural network layer.
+Decoder (for lack of a better name): Both the feature extractor and sequence processor output a fixed-length vector. These are merged together and processed by a Dense layer to make a final prediction. 
+
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(106).png)
 
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab3/screenshots/Screenshot%20(107).png)
