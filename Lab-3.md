@@ -12,7 +12,8 @@
   2.Perform analytics on your own dataset using Kmeans Clustering a MachineLearningand Deep Learning based Unsupervised 
     Learning.
 ### Approach:
-  Step 1: Extracted the features from
+  Step 1: Extracted the features from Flickr_8k dataset using VGG model. we use Keras which provides this pre-trained 
+  model directly.
 
 
  
