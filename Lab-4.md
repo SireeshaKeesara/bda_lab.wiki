@@ -1,12 +1,9 @@
 Downloaded videos with subtitles from youtube using pytube library.
 
-![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab4/screenshots/youtubedownload.PNG)
-
-Extracting image frames from downloaded video.
-
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab4/screenshots/Screenshot%20(131).png)
 
-Storing the images with corresponding captions in the captions.txt file.
+
+Extracting image frames from downloaded video.
 
 ![](https://github.com/SireeshaKeesara/bda_lab/blob/master/lab4/screenshots/imageframes.PNG)
 
